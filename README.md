@@ -27,6 +27,29 @@ hassan@battlefield:~$ ./status.sh
 [+] Location ........ Morocco
 ```
  
+<h2 align="center">🩸 THE JOURNEY</h2>
+ 
+<table align="center">
+  <tr>
+    <td align="center" width="33%"><h3>🎓 Student</h3>Computer Engineering<br/>FP Taroudant<br/>Ibn Zohr University</td>
+    <td align="center" width="33%"><h3>🚀 Founder</h3><b>Atlasium</b><br/>AI Automation<br/>Web Development</td>
+    <td align="center" width="33%"><h3>👑 Leader</h3>President<br/><b>InAlgora Community</b><br/>Taroudant</td>
+  </tr>
+</table>
+ 
+<h2 align="center">🗡️ WAR ROOM · PROJECTS</h2>
+ 
+<table align="center">
+  <tr>
+    <td width="50%"><h3>🏢 ERP AGRAW</h3>Multi-tenant SaaS ERP with three access levels: Super Admin, Org Admin and Staff.<br/><br/><code>SaaS</code> <code>Multi-tenant</code> <code>In progress</code></td>
+    <td width="50%"><h3>🎟️ QR Ticketing</h3>Ticketing system with QR codes, staff scanning, email delivery and an admin dashboard.<br/><br/><code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code></td>
+  </tr>
+  <tr>
+    <td width="50%"><h3>🌿 GreenFlow</h3>University CMS project about energy efficiency in Morocco.<br/><br/><code>WordPress</code> <code>CMS</code></td>
+    <td width="50%"><h3>⚡ Atlasium</h3>Agency building AI automations and websites for clients.<br/><br/><code>AI</code> <code>Automation</code> <code>Web</code></td>
+  </tr>
+</table>
+ 
 <h2 align="center">⚔️ ARSENAL</h2>
  
 <p align="center">
@@ -46,6 +69,12 @@ hassan@battlefield:~$ ./status.sh
  
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hassanbizgaren&bg_color=000000&color=ffffff&line=E50914&point=ffffff&area=true&area_color=5c0000&hide_border=true" alt="Activity" />
+</p>
+ 
+<h2 align="center">🐍 THE HUNT</h2>
+ 
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/hassanbizgaren/hassanbizgaren/output/snake.svg" alt="Contribution snake" />
 </p>
  
 <div align="center">
